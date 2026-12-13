@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "orinax.timer",
+  "name": "Timer",
+  "version": "1.0.0",
+  "author": "Orinax",
+  "description": "A stopwatch and countdown timer in the bar",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "BarWidget.qml" },
+  "barWidget": {
+    "displayName": "Timer",
+    "description": "A stopwatch and countdown timer in the bar",
+    "category": "Time",
+    "allowMultiple": false,
+    "defaultSection": "centerBegin",
+    "schema": [
+      {
+        "key": "alwaysShow",
+        "type": "boolean",
+        "label": "Always Show",
+        "description": "Show the timer icon when idle without waiting for hover.",
+        "defaultValue": false
+      }
+    ]
+  }
+}
