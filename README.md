@@ -54,16 +54,7 @@ State is saved to `~/.local/state/omarchy/orinax.timer.json`. The chime is `alar
 
 ## Developing
 
-Clone the repo anywhere, then link it into the plugins folder:
-
-```bash
-ln -s "$PWD" ~/.config/omarchy/plugins/orinax.timer
-omarchy plugin enable orinax.timer --section centerBegin --before omarchy.indicators
-omarchy plugin validate "$PWD"          # validate the real folder, not the link
-omarchy agent look plugin "$PWD" --set ownHoverHeld=true
-```
-
-The shell notices saved changes, but it can keep running the code it compiled first. Run `omarchy-restart-shell` to be sure the bar is using your latest edits.
+See [DEVELOPING.md](DEVELOPING.md) for how changes get from this repo onto the bar.
 
 ## License
 
